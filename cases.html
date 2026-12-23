@@ -135,6 +135,20 @@
       padding-left: 1.25rem;
     }
     .case-row.open .case-detail { max-height: 2000px; }
+
+    /* Fraud alert */
+    .fraud-alert { --alert: #a3341f; max-width: 72ch; background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--alert); padding: 1.5rem 1.75rem; margin-bottom: 3.5rem; box-shadow: 0 1px 2px rgba(163,52,31,0.05), 0 8px 24px rgba(163,52,31,0.07); }
+    .fraud-alert h2 { font-size: clamp(1.35rem,2.4vw,1.7rem); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--alert); margin-bottom: 0.85rem; }
+    .fraud-alert p { font-size: 0.95rem; line-height: 1.7; color: var(--ink); }
+    .fraud-alert p + p { margin-top: 0.6rem; }
+    .fraud-alert strong { font-weight: 600; }
+    .fraud-alert .nowrap { white-space: nowrap; }
+    .fraud-alert a { color: var(--alert); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; transition: color 0.2s; }
+    .fraud-alert a:hover { color: var(--ink); }
+    .fraud-alert a:focus-visible { outline: 2px solid var(--alert); outline-offset: 2px; }
+    .fraud-alert a:active { opacity: 0.7; }
+    @media (prefers-color-scheme: dark) { .fraud-alert { --alert: #f08a72; } }
+    @media (max-width: 640px) { .fraud-alert { padding: 1.25rem 1.25rem; margin-bottom: 2.5rem; } .fraud-alert p { font-size: 0.9rem; } }
   </style>
 </head>
 <body>
@@ -159,6 +173,14 @@
 <!-- ── HEADER ── -->
 <section style="padding:9rem 3rem 5rem;background:var(--bg-warm);border-bottom:1px solid var(--border);">
   <div style="max-width:1280px;margin:0 auto;">
+    <!-- Fraud alert -->
+    <aside id="fraud-alert" class="fraud-alert h1" role="note" aria-labelledby="fraud-alert-title">
+      <h2 id="fraud-alert-title" class="serif">Fraud alert: Scammers are impersonating our firm</h2>
+      <p>Someone is using the name of Gerstein Harrow LLP and our attorneys to contact people who lost money in cryptocurrency scams. These messages are not from us.</p>
+      <p>Our emails come only from <strong class="nowrap">@gerstein-harrow.com</strong>. We do not use <span class="nowrap">gerstein-harrowllp.com</span> or the phone number <span class="nowrap">202-415-0409</span>.</p>
+      <p>If you received a suspicious message, we recommend that you do not sign anything, send money, or share personal information. Feel free to email us at <a class="nowrap" href="mailto:hi@gerstein-harrow.com">hi@gerstein-harrow.com</a> to verify it, and report it at <a href="https://www.ic3.gov" target="_blank" rel="noopener noreferrer">ic3.gov</a>.</p>
+    </aside>
+
     <span class="h1 section-label">Recent Litigation</span>
     <h1 class="h2 serif" style="font-size:clamp(2.8rem,6vw,6rem);font-weight:400;line-height:1.05;letter-spacing:-0.03em;color:var(--navy);margin-bottom:1.5rem;">
       What We&#x2019;re<br><em>Working On</em>
